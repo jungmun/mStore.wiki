@@ -1,9 +1,7 @@
 1) Product View에서 아래 항목 추가(products.jsp)
 
-   <td> 
-     <a href="<c:url value="/viewProduct/${product.id}" />"> 
-     <i class="fa fa-info-circle"></i> </a>
-   </td>
+   <td> <a href="<c:url value="/viewProduct/${product.id}" />"> 
+     <i class="fa fa-info-circle"></i> </a></td>
 
  ---> 각각의 product 정보 확인을 위해 우측에 i표시 아이콘을 클릭하면 /viewProduct/${product.id} 의 request가 발생한다.
 
