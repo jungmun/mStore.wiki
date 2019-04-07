@@ -1,6 +1,7 @@
 1) Product View에서 아래 항목 추가(products.jsp)
 
-<a href="<c:url value="/viewProduct/${product.id}" />"> <i class="fa fa-info-circle"></i> </a>
+<td> <a href="<c:url value="/viewProduct/${product.id}" />"> 
+<i class="fa fa-info-circle"></i> </a> </td>
 
  ---> 각각의 product 정보 확인을 위해 우측에 i표시 아이콘을 클릭하면 /viewProduct/${product.id} 의 request가 발생한다.
 
@@ -22,8 +23,8 @@ model에 productId에 해당하는 객체를 추가한 후 viewProduct(logical v
 3) Product Detail Page에서는 BootStrap의 Grid 시스템을 사용한다(viewProduct.jsp)
 
 <div class="row">
-	<div class="col-md-6">
-		<c:set var="imageFilename" 	value="/resources/images/${product.id}.jpg" />
+	  <div class="col-md-6">
+		<c:set var="imageFilename" value="/resources/images/${product.id}.jpg" />
 		<img src="<c:url value="${imageFilename}" />" alt="image" style="width: 80%" />
 				
 		<div class="col-md-6">
