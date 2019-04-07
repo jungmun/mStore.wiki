@@ -1,3 +1,4 @@
+1. 코드설명
 1) Product View에서 아래 항목 추가(products.jsp)
 
 <td> <a href="<c:url value="/viewProduct/${product.id}" />"> 
@@ -45,3 +46,15 @@ model에 productId에 해당하는 객체를 추가한 후 viewProduct(logical v
     <put-attribute name="title" value="Product Detail Page" />
     <put-attribute name="body" value="/WEB-INF/views/viewProduct.jsp" />
   </definition>
+
+
+2. 실행화면
+
+product1 상세보기
+![product1 상세보기](https://github.com/jungmun/mStore/blob/master/src/main/webapp/resources/images/result1.JPG)
+
+product2 상세보기
+![product2 상세보기](https://github.com/jungmun/mStore/blob/master/src/main/webapp/resources/images/result2.JPG)
+
+product3 상세보기
+![product3 상세보기](https://github.com/jungmun/mStore/blob/master/src/main/webapp/resources/images/result3.JPG)
